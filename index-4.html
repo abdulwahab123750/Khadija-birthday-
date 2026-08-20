@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#25003f">
+<title>Happy Birthday Khadija 💜</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&display=swap');
+
+:root{
+  --bg:#170022;
+  --bg2:#290044;
+  --purple:#7d20b7;
+  --bright:#d66cff;
+  --pink:#f1a5ff;
+  --gold:#e9c46a;
+  --white:#fff8ff;
+  --card:rgba(70,17,101,.72);
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  min-height:100vh;
+  overflow-x:hidden;
+  color:var(--white);
+  font-family:"Cormorant Garamond",Georgia,serif;
+  background:
+    radial-gradient(circle at 50% 20%,#5c1688 0,#310052 28%,#180026 58%,#08000d 100%);
+}
+
+/* ---------- magical background ---------- */
+body:before{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-4;
+  background-image:
+    radial-gradient(circle,rgba(255,255,255,.85) 0 1px,transparent 1.7px),
+    radial-gradient(circle,rgba(229,140,255,.55) 0 1px,transparent 1.8px);
+  background-size:83px 83px,137px 137px;
+  background-position:12px 10px,50px 40px;
+  animation:starDrift 18s linear infinite;
+  opacity:.45;
+}
+body:after{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-3;
+  background:radial-gradient(circle at 50% 25%,rgba(210,73,255,.2),transparent 45%);
+  pointer-events:none;
+}
+@keyframes starDrift{
+  to{background-position:95px 93px,-87px 177px}
+}
+
+/* ---------- string lights ---------- */
+.lights{
+  position:absolute;
+  left:0;
+  top:0;
+  width:100%;
+  height:70px;
+  display:flex;
+  justify-content:space-around;
+  padding:0 5%;
+  z-index:20;
+}
+.lights:before{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  top:6px;
+  height:55px;
+  border-top:2px solid rgba(55,30,42,.9);
+  border-radius:50%;
+}
+.bulb{
+  position:relative;
+  width:13px;
+  height:13px;
+  margin-top:17px;
+  border-radius:50%;
+  background:#fff3b5;
+  box-shadow:0 0 8px #fff,0 0 22px #ffd97a,0 0 35px #e18cff;
+  animation:twinkle 1.3s ease-in-out infinite alternate;
+}
+.bulb:nth-child(2n){animation-delay:.3s}
+.bulb:nth-child(3n){animation-delay:.7s}
+@keyframes twinkle{from{opacity:.45;transform:scale(.75)}to{opacity:1;transform:scale(1.25)}}
+
+/* ---------- floating decorations ---------- */
+.float-heart,.float-star,.float-butterfly{
+  position:fixed;
+  pointer-events:none;
+  z-index:3;
+  user-select:none;
+}
+.float-heart{font-size:25px;animation:rise 8s linear forwards}
+@keyframes rise{
+  0%{transform:translateY(0) scale(.7);opacity:0}
+  10%{opacity:1}
+  100%{transform:translateY(-110vh) translateX(80px) rotate(360deg) scale(1.15);opacity:0}
+}
+.butterfly{
+  position:absolute;
+  font-size:54px;
+  z-index:8;
+  filter:drop-shadow(0 0 12px #c878ff);
+  animation:fly 13s ease-in-out infinite;
+}
+.b1{left:4%;top:24%}
+.b2{right:6%;top:50%;animation-delay:4s;transform:scale(.8)}
+@keyframes fly{
+  0%,100%{transform:translate(0,0) rotate(8deg)}
+  25%{transform:translate(70px,-35px) rotate(-8deg)}
+  50%{transform:translate(25px,45px) rotate(10deg)}
+  75%{transform:translate(-40px,-20px) rotate(-10deg)}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;
+  min-height:700px;
+  padding:90px 5% 55px;
+  border:1px solid rgba(255,255,255,.25);
+  overflow:hidden;
+}
+.hero-inner{
+  width:min(1100px,100%);
+  margin:auto;
+  display:grid;
+  grid-template-columns:43% 57%;
+  align-items:center;
+  gap:15px;
+}
+.intro{text-align:center;padding-top:30px}
+.kicker{
+  font-size:18px;
+  letter-spacing:2px;
+  margin-bottom:5px;
+  text-shadow:0 0 12px #fff;
+}
+.title{
+  font-family:"Great Vibes",cursive;
+  font-size:clamp(55px,7vw,92px);
+  line-height:.95;
+  font-weight:400;
+  text-shadow:0 0 8px #fff,0 0 24px #ff8cff,0 0 45px #9e21d5;
+  animation:titleGlow 2s ease-in-out infinite alternate;
+}
+.name{
+  display:block;
+  margin-top:3px;
+  font-family:"Great Vibes",cursive;
+  font-size:clamp(75px,10vw,130px);
+  color:#d97cff;
+  line-height:.9;
+  text-shadow:0 0 5px #fff,0 0 15px #d63cff,0 0 35px #9a00d9;
+  animation:nameFloat 3.2s ease-in-out infinite;
+}
+@keyframes titleGlow{
+  to{text-shadow:0 0 12px #fff,0 0 32px #ff9eff,0 0 65px #a914e8}
+}
+@keyframes nameFloat{
+  50%{transform:translateY(-8px)}
+}
+.divider{
+  width:230px;
+  height:1px;
+  background:linear-gradient(90deg,transparent,var(--gold),transparent);
+  margin:20px auto;
+  position:relative;
+}
+.divider:after{
+  content:"♡";
+  position:absolute;
+  left:50%;
+  top:-14px;
+  transform:translateX(-50%);
+  padding:0 10px;
+  color:#fff;
+  background:#310052;
+  font-size:20px;
+}
+.message{
+  max-width:580px;
+  margin:0 auto 18px;
+  font-size:18px;
+  line-height:1.55;
+}
+
+/* ---------- portrait ---------- */
+.portrait-wrap{
+  width:min(350px,90%);
+  height:450px;
+  margin:auto;
+  padding:7px;
+  border-radius:180px 180px 32px 32px;
+  background:linear-gradient(135deg,#fff4b1,#c86cff,#ffe9a3,#b52cff);
+  box-shadow:0 0 12px #ffd978,0 0 30px #bb3eff,0 0 70px rgba(180,43,255,.55);
+  position:relative;
+  animation:portraitFloat 4s ease-in-out infinite;
+}
+.portrait-wrap:before{
+  content:"";
+  position:absolute;
+  inset:-13px;
+  border-radius:190px 190px 40px 40px;
+  border:1px solid rgba(239,184,255,.5);
+  box-shadow:0 0 20px rgba(255,176,255,.4);
+  pointer-events:none;
+}
+.portrait{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:inherit;
+  display:block;
+}
+@keyframes portraitFloat{50%{transform:translateY(-10px)}}
+
+/* ---------- date ---------- */
+.date-box{
+  width:min(570px,100%);
+  margin:22px auto;
+  padding:16px 22px;
+  border:2px solid #dd69ff;
+  border-radius:16px;
+  background:rgba(65,5,95,.45);
+  box-shadow:0 0 12px #d75cff,0 0 35px rgba(180,40,255,.45),inset 0 0 18px rgba(255,120,255,.1);
+  animation:pulseBorder 2s ease-in-out infinite;
+}
+.date-box .date{
+  font-size:clamp(27px,4vw,38px);
+  font-weight:700;
+  letter-spacing:1px;
+  animation:datePulse 1.5s ease-in-out infinite alternate;
+}
+@keyframes pulseBorder{
+  50%{box-shadow:0 0 22px #d75cff,0 0 45px rgba(180,40,255,.5),inset 0 0 22px rgba(255,120,255,.15)}
+}
+@keyframes datePulse{to{text-shadow:0 0 10px #fff,0 0 25px #e26cff}}
+
+/* ---------- countdown ---------- */
+.countdown{
+  display:flex;
+  justify-content:center;
+  gap:16px;
+  margin-top:12px;
+}
+.counter{
+  min-width:84px;
+  padding:12px 9px;
+  border:1px solid #d85cff;
+  border-radius:12px;
+  background:rgba(48,0,74,.72);
+  box-shadow:0 0 12px rgba(210,75,255,.35);
+}
+.counter strong{
+  display:block;
+  font-size:31px;
+  line-height:1;
+  color:#fff;
+}
+.counter span{font-size:14px}
+
+/* ---------- sections ---------- */
+.section{
+  position:relative;
+  padding:55px 5%;
+  border-top:1px solid rgba(255,255,255,.3);
+}
+.section-title{
+  text-align:center;
+  font-family:"Great Vibes",cursive;
+  font-size:clamp(40px,6vw,58px);
+  font-weight:400;
+  color:#f1c4ff;
+  text-shadow:0 0 12px #c84dff;
+}
+.section-title-line{
+  width:220px;
+  height:1px;
+  margin:8px auto 28px;
+  background:linear-gradient(90deg,transparent,#e7bd63,transparent);
+  position:relative;
+}
+.section-title-line:after{content:"♥";position:absolute;left:50%;top:-13px;transform:translateX(-50%);font-size:19px;color:#fff}
+
+/* ---------- prayer cards ---------- */
+.prayers{
+  width:min(1000px,100%);
+  margin:auto;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+}
+.card{
+  position:relative;
+  padding:28px 32px 35px;
+  min-height:300px;
+  text-align:center;
+  border:1px solid #c66cff;
+  border-radius:25px;
+  background:linear-gradient(145deg,rgba(91,22,128,.78),rgba(48,5,74,.82));
+  box-shadow:0 0 20px rgba(185,63,255,.3),inset 0 0 30px rgba(217,95,255,.08);
+  overflow:hidden;
+  transition:.45s;
+}
+.card:hover{transform:translateY(-7px);box-shadow:0 0 32px rgba(205,82,255,.6)}
+.card:after{
+  content:"✧";
+  position:absolute;
+  right:20px;
+  bottom:10px;
+  font-size:85px;
+  color:rgba(255,210,255,.08);
+}
+.card h3{font-size:25px;color:#f1c6ff;margin-bottom:15px}
+.card p{font-size:17px;line-height:1.7}
+.amen{font-size:30px;margin-top:17px;color:#e9c46a}
+
+/* ---------- gallery ---------- */
+.gallery{
+  width:min(1100px,100%);
+  margin:10px auto 0;
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  gap:20px;
+  align-items:start;
+}
+.polaroid{
+  background:#fff;
+  padding:8px 8px 14px;
+  color:#4d155f;
+  box-shadow:0 8px 20px rgba(0,0,0,.35);
+  transform:rotate(-2deg);
+  transition:.4s;
+}
+.polaroid:nth-child(even){transform:rotate(2.5deg)}
+.polaroid:nth-child(3){transform:rotate(-1deg)}
+.polaroid:hover{transform:translateY(-12px) rotate(0) scale(1.05);z-index:5}
+.polaroid img{
+  display:block;
+  width:100%;
+  aspect-ratio:4/5;
+  object-fit:cover;
+  background:linear-gradient(135deg,#6b1a8f,#c96bff);
+}
+.polaroid figcaption{
+  text-align:center;
+  font-size:17px;
+  padding-top:8px;
+  font-weight:700;
+}
+.tape{
+  width:44px;height:12px;
+  position:absolute;
+  left:50%;top:-5px;
+  transform:translateX(-50%) rotate(-3deg);
+  background:rgba(237,208,126,.75);
+}
+
+/* ---------- always remember ---------- */
+.remember{
+  width:min(1000px,100%);
+  margin:10px auto;
+  padding:30px 45px;
+  text-align:center;
+  border:1px solid #d69aff;
+  border-radius:60px;
+  background:rgba(47,3,71,.65);
+  box-shadow:0 0 30px rgba(188,68,255,.35);
+}
+.remember p{font-size:19px;line-height:1.65}
+.remember .big{font-size:28px;font-weight:700;margin-top:7px}
+.glow-heart{
+  font-size:42px;
+  display:inline-block;
+  animation:heartBeat 1.2s infinite;
+  text-shadow:0 0 12px #ff66ff;
+}
+@keyframes heartBeat{50%{transform:scale(1.2)}}
+
+/* ---------- music ---------- */
+.music{
+  position:absolute;
+  right:24px;
+  top:82px;
+  z-index:25;
+  padding:10px 18px;
+  border-radius:25px;
+  border:1px solid #b76be0;
+  background:rgba(51,9,72,.7);
+  color:white;
+  font-family:inherit;
+  font-size:16px;
+  cursor:pointer;
+  box-shadow:0 0 12px rgba(203,88,255,.35);
+}
+.music:hover{box-shadow:0 0 22px #d85cff}
+
+/* ---------- footer / top ---------- */
+footer{
+  border-top:1px solid rgba(255,255,255,.2);
+  padding:20px;
+  text-align:center;
+  color:#d8b4e6;
+}
+footer b{color:#efb0ff}
+.top{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  width:47px;height:47px;
+  border:0;border-radius:50%;
+  background:#8b25c2;
+  color:#fff;
+  font-size:23px;
+  cursor:pointer;
+  box-shadow:0 0 20px #bd42ff;
+  z-index:50;
+}
+
+/* ---------- mobile ---------- */
+@media(max-width:850px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero{padding-top:115px}
+  .intro{order:1}
+  .portrait-wrap{order:2;width:min(290px,90%);height:370px}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .prayers{grid-template-columns:1fr}
+  .b1{left:1%;top:30%}
+  .b2{right:1%;top:56%}
+}
+@media(max-width:500px){
+  .hero{padding-left:14px;padding-right:14px}
+  .music{top:72px;right:12px;font-size:13px;padding:8px 12px}
+  .title{font-size:57px}
+  .name{font-size:83px}
+  .message{font-size:16px}
+  .countdown{gap:7px}
+  .counter{min-width:70px;padding:10px 5px}
+  .counter strong{font-size:24px}
+  .counter span{font-size:12px}
+  .section{padding:45px 13px}
+  .card{padding:25px 20px}
+  .gallery{gap:13px}
+  .polaroid figcaption{font-size:14px}
+  .remember{padding:27px 20px;border-radius:35px}
+  .remember p{font-size:17px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Top string lights -->
+<div class="lights">
+  <i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i>
+  <i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i>
+  <i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i>
+</div>
+
+<!-- Decorative butterflies -->
+<div class="butterfly b1">🦋</div>
+<div class="butterfly b2">🦋</div>
+
+<!-- HERO -->
+<header class="hero" id="home">
+  <button class="music" id="musicBtn">🎵 Play Birthday Song</button>
+
+  <div class="hero-inner">
+    <div class="portrait-wrap">
+      <img class="portrait" src="khadija.jpg" alt="Khadija" onerror="this.style.background='linear-gradient(135deg,#551275,#c45cff)';">
+    </div>
+
+    <div class="intro">
+      <div class="kicker">✨ A Special Day for a Special Soul ✨</div>
+      <h1 class="title">Happy Birthday</h1>
+      <span class="name">Khadija</span>
+      <div class="divider"></div>
+
+      <p class="message">
+        May your day be as beautiful, amazing and special as you are.
+        You deserve all the happiness in this world and more.
+      </p>
+
+      <!-- Change the displayed date here -->
+      <div class="date-box">
+        <div class="date" id="dateText">20 August 2026</div>
+      </div>
+
+      <div class="countdown">
+        <div class="counter"><strong id="days">00</strong><span>Days</span></div>
+        <div class="counter"><strong id="hours">00</strong><span>Hours</span></div>
+        <div class="counter"><strong id="minutes">00</strong><span>Minutes</span></div>
+        <div class="counter"><strong id="seconds">00</strong><span>Seconds</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- PRAYERS -->
+<section class="section">
+  <h2 class="section-title">A Special Prayer</h2>
+  <div class="section-title-line"></div>
+
+  <div class="prayers">
+    <article class="card">
+      <h3>♡ Mummy's Prayer</h3>
+      <p>
+        May Allah (SWT) bless Mummy with good health, a long and
+        beautiful life, endless happiness and peace. May He reward
+        her for every sacrifice, every prayer and every act of love.
+        May Allah protect her from every hardship, place barakah in
+        her life, grant her strength and make Jannatul Firdaus her
+        eternal home.
+      </p>
+      <div class="amen">🤲</div>
+      <b>Ameen Ya Rabbal Alameen.</b>
+    </article>
+
+    <article class="card">
+      <h3>♡ For Khadija</h3>
+      <p>
+        May Allah (SWT) bless you with a beautiful life filled with
+        barakah, success, peace, love and endless joy. May He protect
+        your heart, guide your steps, answer your sincere prayers and
+        make your dreams come true in the best way.
+      </p>
+      <div class="amen">🤲</div>
+      <b>Ameen Ya Rabbal Alameen.</b>
+    </article>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section">
+  <h2 class="section-title">Moments to Treasure</h2>
+  <div class="section-title-line"></div>
+
+  <div class="gallery">
+    <figure class="polaroid">
+      <div class="tape"></div>
+      <img src="photo2.jpg" alt="Khadija memory">
+      <figcaption>A Beautiful Memory</figcaption>
+    </figure>
+
+    <figure class="polaroid">
+      <div class="tape"></div>
+      <img src="photo3.jpg" alt="Khadija memory">
+      <figcaption>Beautiful Smile</figcaption>
+    </figure>
+
+    <figure class="polaroid">
+      <div class="tape"></div>
+      <img src="photo4.jpg" alt="Khadija memory">
+      <figcaption>Happy Birthday</figcaption>
+    </figure>
+
+    <figure class="polaroid">
+      <div class="tape"></div>
+      <img src="photo5.jpg" alt="Khadija memory">
+      <figcaption>A Special Moment</figcaption>
+    </figure>
+
+    <figure class="polaroid">
+      <div class="tape"></div>
+      <img src="khadija.jpg" alt="Khadija">
+      <figcaption>Khadija 💜</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ALWAYS REMEMBER -->
+<section class="section">
+  <div class="remember">
+    <h2 class="section-title" style="margin-bottom:10px">Always Remember</h2>
+    <p>
+      You are loved, you are valued and you make this world a better
+      place just by being in it.
+    </p>
+    <p>Keep shining, keep smiling and never stop being you.</p>
+    <p class="big">Happy Birthday, Khadija! 💜</p>
+    <div class="glow-heart">♡</div>
+  </div>
+</section>
+
+<footer>
+  With Love &amp; Best Wishes 💜 &nbsp;|&nbsp; Made with ❤️ for <b>Khadija</b>
+</footer>
+
+<button class="top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<audio id="birthdaySong" loop>
+  <source src="birthday-song.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+/* =========================================================
+   NEXT BIRTHDAY COUNTDOWN
+   Set Khadija's birthday month and day here.
+   The countdown automatically targets the next occurrence
+   and resets for the following year after the birthday.
+========================================================= */
+const birthdayMonth = 8;  // August
+const birthdayDay = 20;   // 20th
+
+function getNextBirthday(){
+  const now = new Date();
+
+  let next = new Date(
+    now.getFullYear(),
+    birthdayMonth - 1,
+    birthdayDay,
+    0, 0, 0, 0
+  );
+
+  // If this year's birthday has already passed, use next year.
+  if(next.getTime() <= now.getTime()){
+    next = new Date(
+      now.getFullYear() + 1,
+      birthdayMonth - 1,
+      birthdayDay,
+      0, 0, 0, 0
+    );
+  }
+
+  return next;
+}
+
+function updateBirthdayDate(){
+  const next = getNextBirthday();
+
+  const formatted = next.toLocaleDateString("en-GB", {
+    day: "numeric",
+    month: "long",
+    year: "numeric"
+  });
+
+  document.getElementById("dateText").textContent = formatted;
+}
+
+function updateCountdown(){
+  const now = new Date();
+  const next = getNextBirthday();
+
+  let distance = next.getTime() - now.getTime();
+
+  if(distance < 0){
+    distance = 0;
+  }
+
+  const days = Math.floor(distance / 86400000);
+  const hours = Math.floor((distance % 86400000) / 3600000);
+  const minutes = Math.floor((distance % 3600000) / 60000);
+  const seconds = Math.floor((distance % 60000) / 1000);
+
+  document.getElementById("days").textContent =
+    String(days).padStart(2, "0");
+
+  document.getElementById("hours").textContent =
+    String(hours).padStart(2, "0");
+
+  document.getElementById("minutes").textContent =
+    String(minutes).padStart(2, "0");
+
+  document.getElementById("seconds").textContent =
+    String(seconds).padStart(2, "0");
+
+  updateBirthdayDate();
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+/* Floating purple hearts */
+function makeHeart(){
+  const heart=document.createElement("span");
+  heart.className="float-heart";
+  heart.textContent=["💜","♡","♥","✨"][Math.floor(Math.random()*4)];
+  heart.style.left=(Math.random()*100)+"vw";
+  heart.style.bottom="-35px";
+  heart.style.fontSize=(15+Math.random()*20)+"px";
+  heart.style.animationDuration=(6+Math.random()*4)+"s";
+  document.body.appendChild(heart);
+  setTimeout(()=>heart.remove(),10000);
+}
+setInterval(makeHeart,700);
+
+/* Music button */
+const song=document.getElementById("birthdaySong");
+const musicBtn=document.getElementById("musicBtn");
+
+musicBtn.addEventListener("click",()=>{
+  if(song.paused){
+    song.play().then(()=>{
+      musicBtn.textContent="⏸ Pause Birthday Song";
+    }).catch(()=>{
+      musicBtn.textContent="🎵 Add birthday-song.mp3";
+    });
+  }else{
+    song.pause();
+    musicBtn.textContent="🎵 Play Birthday Song";
+  }
+});
+
+/* Little sparkle burst when user taps */
+document.addEventListener("click",(e)=>{
+  for(let i=0;i<4;i++){
+    const s=document.createElement("span");
+    s.textContent="💜";
+    s.style.position="fixed";
+    s.style.left=e.clientX+"px";
+    s.style.top=e.clientY+"px";
+    s.style.zIndex="100";
+    s.style.pointerEvents="none";
+    s.style.fontSize="18px";
+
+    document.body.appendChild(s);
+
+    const x=(Math.random()-.5)*100;
+    const y=(Math.random()-.5)*100;
+
+    s.animate([
+      {transform:"translate(0,0) scale(1)",opacity:1},
+      {transform:`translate(${x}px,${y}px) scale(.2)`,opacity:0}
+    ],{duration:800,easing:"ease-out"});
+
+    setTimeout(()=>s.remove(),850);
+  }
+});
+</script>
+
+</body>
+</html>
